@@ -1,0 +1,11 @@
+{
+  "id": "org.xinm.hello",
+  "name": "Hello XinM",
+  "summary": "格式验证用最小应用",
+  "description": "用于验证 .xmpkg 打包、签名、校验和增量清单，不作为正式商店应用。",
+  "homepage": "",
+  "license": "MIT",
+  "categories": ["Utility"],
+  "icon": "",
+  "screenshots": []
+}
