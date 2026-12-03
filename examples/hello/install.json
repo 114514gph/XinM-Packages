@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "org.xinm.hello",
+  "desktop": {
+    "name": "Hello XinM",
+    "exec": "bin/hello",
+    "icon": "",
+    "categories": ["Utility"]
+  },
+  "icons": []
+}
