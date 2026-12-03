@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "XinM catalog",
+  "type": "object",
+  "required": ["schema", "generated_at", "apps"],
+  "properties": {
+    "schema": {"const": 1},
+    "generated_at": {"type": "string"},
+    "repository": {"type": "string"},
+    "apps": {"type": "array", "items": {"type": "object"}}
+  }
+}
