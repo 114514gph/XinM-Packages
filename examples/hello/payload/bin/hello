@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "Hello XinM."
+echo "This is a packaging example, not a native XinM binary."
